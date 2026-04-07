@@ -1,0 +1,11 @@
+{
+  "name": "personal-portfolio-website",
+  "version": "1.0.0",
+  "description": "A starter portfolio website built with HTML, CSS, and JavaScript.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "build": "echo \"No build step required for this static site.\""
+  },
+  "devDependencies": {}
+}
